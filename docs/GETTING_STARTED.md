@@ -1,5 +1,9 @@
 # Getting started
 
+The [README](../README.md) has the full steps for Windows, macOS and Linux: downloading the Windows program, installing with Python, and every search option.
+
+The rest of this page sets up RTMT Plus together with Cisco RTMT 15.
+
 Step-by-step setup for RTMT Plus with Cisco RTMT 15 on Windows. macOS/Linux notes are at the end.
 
 RTMT Plus is a companion to Cisco RTMT. It reads your own RTMT install at runtime and never
@@ -113,6 +117,10 @@ Never commit RTMT files, customer logs, or credentials.
 
 ## Current limitations
 
-- Search streams through files and isn't indexed yet, so very large folders are slow. The desktop app may freeze while it searches them.
-- Timestamp parsing recognizes ISO-style dates only. Call-ID and cause detection are heuristic.
-- No live CUCM connection or automatic root-cause diagnosis yet.
+- RTMT Plus is a separate program, not a Cisco RTMT plugin.
+- Search reads every file each time; it doesn't build an index yet, so very large folders are slow.
+- Timestamps are recognized only when written like `2026-11-17 09:00:00`.
+- Call IDs are recognized by common labels (`Call-ID:`, `GlobalCallId=`), which vary by trace type. Cause-code detection is also a best guess.
+- The search window pauses while a large search runs.
+- No live connection to CUCM and no automatic diagnosis yet.
+- Never commit customer or production logs.

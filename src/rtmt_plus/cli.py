@@ -33,7 +33,7 @@ def print_rtmt_info(install: rtmt.RtmtInstall) -> None:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Search local CUCM/RTMT log files")
+    parser = argparse.ArgumentParser(prog="rtmt-plus", description="Search local CUCM/RTMT log files")
     parser.add_argument("paths", nargs="*",
                         help="Files or folders to search (default with --rtmt-home: RTMT's trace download folder)")
     parser.add_argument("-q", "--query", help="Text or regular expression")
