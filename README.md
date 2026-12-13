@@ -56,6 +56,10 @@ This puts RTMT Plus in a folder of its own called `rtmt-plus` in your home folde
 
 Replace `C:\logs` or `~/logs` with your log folder.
 
+## Use it with Cisco RTMT 15
+
+RTMT Plus can find your RTMT 15 install, search its trace download folder, decode cause codes with RTMT's own catalogs, and start RTMT for you. It reads your install at runtime and never includes Cisco files. Setup: [Getting started with RTMT 15](docs/GETTING_STARTED.md); details: [RTMT_INTEGRATION.md](docs/RTMT_INTEGRATION.md).
+
 ## Try it with the sample logs
 
 No logs at hand? The folder [`examples/sample-logs`](examples/sample-logs) has two made-up CUCM-style log files (every number, address and call ID is invented). Download it with the rest of the repository (green **Code** button → **Download ZIP**), choose that folder with **Browse folder**, and search for `503`, `busy` or a call ID. The picture above is that search.
